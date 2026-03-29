@@ -1,0 +1,68 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: transparent;
+  color: var(--color-text-primary);
+}
+.mainTabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  background: rgba(255,255,255,0.7);
+  border-bottom: 1px solid var(--color-border);
+  padding: 6px 10px;
+
+  backdrop-filter: blur(6px);
+  flex-shrink: 0;
+}
+[data-theme="dark"] .mainTabs {
+  background: rgba(22,27,34,0.85);
+}
+.mainTabBtn {
+  padding: 10px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  font-weight: 500;
+
+  transition: all 0.2s ease;
+}
+.mainTabBtn:hover {
+  background: rgba(0,0,0,0.04);
+  color: var(--color-text-primary);
+}
+
+[data-theme="dark"] .mainTabBtn:hover {
+  background: rgba(255,255,255,0.06);
+}
+.activeMainTab {
+  color: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  background: transparent;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .activeMainTab {
+  background: rgba(255,255,255,0.08);
+}                                         
+.activeMainTab::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background: var(--color-primary);
+  margin-top: 6px;
+  border-radius: 2px;
+}
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+
+  padding: 12px;
+}

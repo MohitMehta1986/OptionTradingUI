@@ -1,0 +1,174 @@
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --color-primary: #c84e1a;
+  --color-primary-light: #e16528;
+
+  --color-bg: #f9fafb;
+  --color-dark-bg: #ffffff;
+  --color-dark-alt: #f3f4f6;
+  --color-header-bg: #ffffff;
+  --color-btn: #f3f4f6;
+
+  --color-border: #e5e7eb;
+
+  --color-text-primary: #1f2937;
+  --color-text-secondary: #6b7280;
+
+  --pnl-positive: #16a34a;
+  --pnl-negative: #6b7280;
+
+  --right-border: #c84e1a;
+  --right-primary: rgba(255, 255, 255, 0.15);
+  --right-text: #ffffff;
+
+  --btn-bg: linear-gradient(180deg, #ffffff 0%, #f3f4f6 100%);
+  --btn-border: #e5e7eb;
+  --btn-hover-bg: linear-gradient(180deg, #f3f4f6 0%, #e5e7eb 100%);
+  --btn-glow: rgba(183, 65, 14, 0.15);
+  --btn-text: #1f2937;
+
+  --color-white: #ffffff;
+
+  --color-primary-95: rgba(200, 78, 26, 0.95);
+  --color-primary-50: rgba(200, 78, 26, 0.4);
+
+  --color-positive-95: rgba(22, 163, 74, 0.95);
+  --color-positive-50: rgba(22, 163, 74, 0.5);
+  --color-positive-30: rgba(22, 163, 74, 0.3);
+
+  --color-orange-secondary: #ea580c;
+  --color-orange-secondary-95: rgba(234, 88, 12, 0.95);
+  --color-orange-secondary-50: rgba(234, 88, 12, 0.3);
+
+  --color-brown-dark: #7c2d12;
+  --color-brown-dark-95: rgba(124, 45, 18, 0.95);
+  --color-brown-dark-50: rgba(124, 45, 18, 0.4);
+}
+[data-theme="dark"] {
+  --color-primary: #c84e1a;
+  --color-primary-light: #6b7280;
+
+  --color-bg: #0e1117;
+  --color-dark-bg: #0e1117;
+  --color-dark-alt: #161b22;
+  --color-header-bg: #161b22;
+
+  --color-border: #2a2f3a;
+  --color-btn: #ffffff;
+
+  --color-text-primary: #e6edf3;
+  --color-text-secondary: #8b949e;
+
+  --right-border: #4b5563;
+  --right-primary: rgba(230, 237, 243, 0.78);
+  --right-text: #0e1117;
+
+  --btn-bg: #161b22;
+  --btn-border: #2a2f3a;
+  --btn-hover-bg: #1c2128;
+  --btn-glow: rgba(255,255,255,0.05);
+  --btn-text: #e6edf3;
+
+  --color-white: #ffffff;
+
+  --color-primary-95: rgba(75, 85, 99, 0.95);
+  --color-primary-50: rgba(75, 85, 99, 0.35);
+
+  --color-positive-95: rgba(22, 163, 74, 0.95);
+  --color-positive-50: rgba(22, 163, 74, 0.4);
+  --color-positive-30: rgba(22, 163, 74, 0.3);
+
+  --color-orange-secondary: #ea580c;
+  --color-orange-secondary-95: rgba(234, 88, 12, 0.95);
+  --color-orange-secondary-50: rgba(234, 88, 12, 0.25);
+
+  --color-brown-dark: #7c2d12;
+  --color-brown-dark-95: rgba(124, 45, 18, 0.95);
+  --color-brown-dark-50: rgba(124, 45, 18, 0.35);
+}
+html, body, #root {
+  height: 100%;
+  overflow-y: hidden;
+background: var(--color-bg);
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+}
+.left-panel {
+  background: rgba(255,255,255,0.75);
+}
+
+[data-theme="dark"] .left-panel {
+  background: rgba(14,17,23,0.85);
+  backdrop-filter: blur(6px);
+}
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.9),
+    rgba(243,244,246,0.9)
+  );
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+[data-theme="dark"] .card {
+  background: linear-gradient(
+    180deg,
+    rgba(22,27,34,0.9),
+    rgba(14,17,23,0.9)
+  );
+  box-shadow: 0 6px 24px rgba(0,0,0,0.3);
+  backdrop-filter: blur(6px);
+}
+.right-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.96),
+    rgba(243,244,246,0.92)
+  );
+  border-left: 1px solid var(--color-border);
+  box-shadow: -4px 0 16px rgba(0,0,0,0.08);
+}
+
+[data-theme="dark"] .right-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(22,27,34,0.92),
+    rgba(14,17,23,0.92)
+  );
+  border-left: 1px solid var(--color-border);
+  box-shadow: -8px 0 30px rgba(0,0,0,0.5);
+  backdrop-filter: blur(8px);
+}
+
+.button {
+  background: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  border-radius: 6px;
+}
+
+.button:hover {
+  background: var(--btn-hover-bg);
+  box-shadow: 0 0 0 1px var(--btn-glow);
+}
+.row:hover {
+  background: rgba(0,0,0,0.03);
+}
+
+[data-theme="dark"] .row:hover {
+  background: rgba(255,255,255,0.06);
+}
+.header {
+  background: radial-gradient(
+    600px 200px at center,
+    var(--color-primary-50),
+    transparent 70%
+  );
+}
+button {
+  border-radius: 8px !important; 
+  font-weight: 600 !important;
+}

@@ -1,0 +1,313 @@
+.tabRoot {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: transparent;
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+.accountsContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(243,244,246,0.92));
+  color: var(--color-text-primary);
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  margin: 6px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+}
+
+[data-theme="dark"] .accountsContainer {
+  background: linear-gradient(180deg, rgba(22,27,34,0.92), rgba(14,17,23,0.92));
+  box-shadow: 0 10px 36px rgba(0,0,0,0.4);
+  backdrop-filter: blur(6px);
+}
+
+.accountsTable {
+  flex: 1;
+  overflow: auto;
+}
+
+.accountsTable::-webkit-scrollbar {
+  width: 8px;
+}
+
+.accountsTable::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 4px;
+}
+
+.accountsHeader {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-header-bg);
+  border-bottom: 1px solid var(--color-border);
+  display: grid;
+  grid-template-columns:
+    65px 65px 65px 105px 70px 110px 130px 130px
+    minmax(150px, 1fr) minmax(150px, 1fr) minmax(130px, 1fr)
+    minmax(180px, 1.5fr) minmax(180px, 1.5fr)
+    110px 110px 150px;
+  min-width: 1420px;
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.accountsHeader div {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+}
+
+.accountsRow {
+  display: grid;
+  grid-template-columns:
+    65px 65px 65px 105px 70px 110px 130px 130px
+    minmax(150px, 1fr) minmax(150px, 1fr) minmax(130px, 1fr)
+    minmax(180px, 1.5fr) minmax(180px, 1.5fr)
+    110px 110px 150px;
+  min-width: 1420px;
+  border-bottom: 1px solid var(--color-border);
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.accountsRow:hover {
+  background: rgba(0,0,0,0.03);
+  transform: translateX(2px);
+}
+
+[data-theme="dark"] .accountsRow:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.accountsHeader div,
+.accountsRow div {
+  padding: 6px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.accountsRow div {
+  color: var(--color-text-primary);
+  font-weight: 500;
+}
+
+.selectedRow {
+  background: var(--color-dark-alt);
+  border-left: 2px solid var(--color-primary);
+}
+
+.accountsRow input,
+.accountsRow select {
+  width: 100%;
+  height: 24px;
+  background: var(--color-header-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-size: 10px;
+  padding: 3px;
+  transition: 0.2s ease;
+}
+
+.accountsRow input:hover,
+.accountsRow select:hover {
+  border-color: var(--color-primary);
+}
+
+.accountsRow input:focus,
+.accountsRow select:focus {
+  outline: none;
+  border: 1px solid var(--color-primary);
+  box-shadow: 0 0 0 2px var(--btn-glow);
+}
+
+.statusCircle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #16a34a;
+}
+
+.statusCircle.red {
+  background: #dc2626;
+}
+
+.deleteIcon,
+.logoutIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+
+.deleteIcon:hover {
+  color: #dc2626;
+  background: rgba(220,38,38,0.08);
+}
+
+.logoutIcon:hover {
+  color: #d97706;
+  background: rgba(217,119,6,0.08);
+}
+
+.addRowBtn {
+  margin: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--color-border);
+  background: var(--color-header-bg);
+  color: var(--color-text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.addRowBtn:hover {
+  background: var(--color-dark-alt);
+  color: var(--color-primary);
+}
+
+.bottomSection {
+  padding: 10px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-header-bg);
+}
+
+.bottomButtons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.rightButtons {
+  display: flex;
+  gap: 10px;
+}
+
+.verifyBtn,
+.quickBtn {                         
+  font-size: 11px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  background: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-border)!important;
+  cursor: pointer;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.startBtn,
+.updateButton {
+  font-size: 11px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+.updateButton{
+  border: 1px solid var(--color-primary);
+}
+.startBtn:hover,
+.updateButton:hover {
+  box-shadow: 0 6px 10px var(--btn-glow);
+}
+
+.verifyBtn:hover,
+.quickBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.stopBtn {
+  background: #e5e7eb;
+  color: #9ca3af;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.startBtn:disabled,
+.quickBtn:disabled,
+.stopBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.niftyBox {
+  font-weight: 600;
+  font-size: 11px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--color-header-bg);
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.niftyContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.niftyPrice {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.priceUp {
+  color: #16a34a;
+}
+
+.priceDown {
+  color: #dc2626;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.statusDot.online {
+  background: #16a34a;
+}
+
+.statusDot.offline {
+  background: #dc2626;
+}

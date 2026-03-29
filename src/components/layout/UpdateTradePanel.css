@@ -1,0 +1,133 @@
+.utOverlay {
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.utWrapper {
+  top: 240px;
+  left: 520px;
+  min-width: 480px;
+  min-height: 600px;
+  cursor: move;
+  border-radius: 12px;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.92),
+    rgba(243,244,246,0.92)
+  );
+
+  border: 1px solid var(--color-border);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.12);
+}
+
+[data-theme="dark"] .utWrapper {
+  background: linear-gradient(
+    180deg,
+    rgba(22,27,34,0.92),
+    rgba(14,17,23,0.92)
+  );
+  box-shadow: 0 10px 36px rgba(0,0,0,0.5);
+}
+
+.utTitleBar {
+  background: transparent;
+  padding: 8px 12px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border);
+  cursor: move;
+  color: var(--color-text-primary);
+}
+
+.utTitleBar button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  transition: 0.2s ease;
+}
+
+.utTitleBar button:hover {
+  color: var(--color-text-primary);
+}
+
+.utBox {
+  background: transparent;
+  padding: 12px;
+  overflow: auto;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.utRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.utField {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.utLabel {
+  font-size: 11px;
+  margin-bottom: 2px;
+  color: var(--color-text-secondary);
+}
+
+.utInput,
+.utSelect {
+  padding: 6px 8px;
+  font-size: 11px;
+  outline: none;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-dark-alt);
+  color: var(--color-text-primary);
+  transition: 0.2s ease;
+}
+input:focus,
+select:focus {
+  border-color: var(--color-primary-light) !important;
+  box-shadow: 0 0 0 2px var(--btn-glow);
+}
+.utInput:hover,
+.utSelect:hover {
+  border-color: var(--color-primary-light);
+    border-color: var(--color-primary-light);
+  box-shadow: 0 0 0 2px var(--btn-glow);
+}
+
+.utBtnRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.updateBtn {
+  padding: 6px 14px;
+  border: 1px solid var(--color-border)  !important;
+     background: transparent;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.updateBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}

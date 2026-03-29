@@ -1,0 +1,35 @@
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.orderTable {
+  width: max-content;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+thead {
+  position: sticky;
+  top: 0;
+  background: var(--color-header-bg);
+  color: var(--color-text-primary);
+  z-index: 5;
+  border-bottom: 1px solid var(--color-border);
+}
+
+th,
+td {
+  min-width: 140px;
+  padding: 6px;
+  border: 1px solid var(--color-border);
+  white-space: nowrap;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+tr:hover {
+  background: #f9fafb;
+}

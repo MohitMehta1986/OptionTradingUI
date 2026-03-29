@@ -1,0 +1,152 @@
+.accountsWrapper {
+  width: 100%;
+  max-width: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.9),
+    rgba(243,244,246,0.9)
+  );
+  border-radius: 10px;
+  min-width: 0;
+  border: 1px solid var(--color-border);
+  overflow-x: auto;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  max-height: 600px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+[data-theme="dark"] .accountsWrapper {
+  background: linear-gradient(
+    180deg,
+    rgba(22,27,34,0.9),
+    rgba(14,17,23,0.9)
+  );
+  box-shadow: 0 6px 24px rgba(0,0,0,0.3);
+  backdrop-filter: blur(6px);
+}
+
+.accountsContainer {
+  width: 100%;
+  background: transparent;
+}
+
+.ordersTable {
+  border-collapse: collapse;
+  font-size: 12px;
+  min-width: 1200px;
+  width: max-content;
+  table-layout: auto;
+}
+
+.ordersTable thead {
+  background: var(--color-header-bg);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ordersTable th {
+  padding: 12px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.4px;
+  transition: 0.2s ease;
+}
+
+.ordersTable th:hover {
+  background: rgba(0,0,0,0.04);
+}
+
+[data-theme="dark"] .ordersTable th:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.ordersTable tbody tr {
+  border-bottom: 1px solid var(--color-border);
+  transition: 0.2s ease;
+}
+
+.ordersTable tbody tr:hover {
+  background: rgba(0,0,0,0.03);
+}
+
+[data-theme="dark"] .ordersTable tbody tr:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.ordersTable tbody td {
+  padding: 11px 8px;
+  text-align: center;
+  color: var(--color-text-primary);
+}
+
+.pnlPositive {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.pnlNegative {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.buyBtn {
+  background: #16a34a;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.buyBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--btn-glow);
+}
+
+.sellBtn {
+  background: var(--color-primary);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 10px;
+  color: var(--color-white);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.sellBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--btn-glow);
+}
+
+.squareBtn {
+  color: #16a34a;
+  font-weight: 600;
+  font-size: 10px;
+}
+
+.tabRoot {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.accountsWrapper::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.accountsWrapper::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 3px;
+}

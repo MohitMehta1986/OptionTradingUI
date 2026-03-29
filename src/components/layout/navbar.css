@@ -1,0 +1,158 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 10px 20px;
+    background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(8px);
+}
+
+[data-theme="dark"] .navbar {
+  background: rgba(22,27,34,0.85);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  background: rgba(16,185,129,0.05);
+  gap: 20px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.4px;
+}
+
+.niftyBox {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 140px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.9),
+    rgba(243,244,246,0.9)
+  );
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+[data-theme="dark"] .niftyBox {
+  background: linear-gradient(
+    180deg,
+    rgba(22,27,34,0.9),
+    rgba(14,17,23,0.9)
+  );
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.niftyLeft {
+  display: flex;
+  align-items: center;
+  padding-right: 10px;
+  border-right: 1px solid var(--color-border);
+}
+
+.niftyLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.niftyRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.niftyPrice {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.niftyPrice.up {
+  color: var(--pnl-positive);
+}
+
+.niftyPrice.down {
+  color: var(--pnl-negative);
+}
+
+.priceUp {
+  color: var(--pnl-positive);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.priceDown {
+  color: var(--pnl-negative);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.statusDot.online {
+  background: #16a34a;
+}
+
+.statusDot.offline {
+  background: #dc2626;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.online {
+  color: #16a34a;
+}
+
+.status.offline {
+  color: #dc2626;
+}
+
+.theme-toggle {
+  position: relative;
+}
+
+.theme-toggle button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  color: var(--color-primary);
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.9),
+    rgba(243,244,246,0.9)
+  );
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+[data-theme="dark"] .theme-toggle button {
+  background: linear-gradient(
+    180deg,
+    rgba(22,27,34,0.9),
+    rgba(14,17,23,0.9)
+  );
+}
+
+.theme-toggle button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
